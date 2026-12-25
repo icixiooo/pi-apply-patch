@@ -2,12 +2,7 @@
 
 Give GPT models a native `apply_patch` tool in [Pi](https://pi.dev/). One Codex patch can create, edit, move, or delete multiple files. No Git repository is required.
 
-```text
-Edited config.ts (+1 -1)
-    -2   timeoutMs: 3000,
-    +2   timeoutMs: 5000,
-ctrl+o to expand
-```
+![Pi previewing one patch across four files with inline diffs and per-file change counts](assets/preview.png)
 
 Pi previews up to three terminal rows of changes per file. Press **Ctrl+O** to expand the diff and see surrounding context.
 
